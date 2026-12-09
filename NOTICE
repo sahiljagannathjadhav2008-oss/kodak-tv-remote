@@ -1,0 +1,18 @@
+Kodak TV Remote
+Copyright 2026 Sahil Jadhav (modifications and branding)
+
+This product is a modified version of "Remote for Android TV"
+(https://github.com/harimoradiya/TV-Remote-for-Android-TV),
+Copyright 2026 Hari Moradiya, licensed under the Apache License, Version 2.0.
+The full licence text is in the LICENSE file. The upstream copyright and licence
+notices have been retained.
+
+Modifications made by Sahil Jadhav are listed in CHANGELOG.md; modified source files
+carry a "Modified by" header. Kodak TV Remote is an independent project and is not
+affiliated with or endorsed by the upstream author or by any TV manufacturer.
+
+Bundled third-party components (each under its own licence, see their projects):
+ConnectSDK (Apache-2.0, including prebuilt libraries under ConnectSDK/libs and
+ConnectSDK/jniLibs), Protocol Buffers, Bouncy Castle, Java-WebSocket, NanoHTTPD,
+OkHttp, Retrofit, Gson, Ktor, Coil, Timber, RxJava/RxAndroid, AndroidX / Jetpack
+Compose / Material Components.
